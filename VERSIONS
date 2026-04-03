@@ -1,1 +1,8 @@
-1.0.0 - Initial release
+1.0.0
+- Initial release
+1.0.1
+- Added GET /users/{email} endpoint to retrieve a user by email
+- POST /users now returns HTTP 201 Created
+- Improved test coverage: added test for GET /users/{email}
+- Switched to environment-based config loading with python-dotenv
+- Minor code cleanup and doc updates
