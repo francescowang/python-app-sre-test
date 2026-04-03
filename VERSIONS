@@ -6,3 +6,11 @@
 - Improved test coverage: added test for GET /users/{email}
 - Switched to environment-based config loading with python-dotenv
 - Minor code cleanup and doc updates
+1.0.2
+- Added moto-based integration tests with isolated fixtures (mock S3 + DynamoDB)
+- Refactored tests into explicit "Happy paths" and "Sad paths"; added 404 and 422 coverage
+- Refactored AWS clients to lazy initialisation with reset helpers (`_get_s3_client`, `_reset_client`, `_get_table`, `_reset_clients`) to improve testability
+- Tests and app now load configuration from environment (python-dotenv)
+- Test fixtures inject per-run table/bucket names
+- Ensured tests do not touch LocalStack or real AWS (moto-only mocks)
+- Minor code cleanup, stability fixes and doc updates

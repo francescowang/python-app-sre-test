@@ -91,10 +91,13 @@ curl "http://localhost:8000/health"
 curl -X POST "http://localhost:8000/users" \
   -F "name=test" \
   -F "email=testuser@email.com" \
-  -F "avatar=@images/testuser-avatar.png"
+  -F "avatar=@images/testuser-avatar.png" | jq
 
 # Get all users
-curl "http://localhost:8000/users"
+curl "http://localhost:8000/users" | jq
+
+# Get specific user by email
+curl "http://localhost:8000/users/email=testuser@email.com" | jq
 ```
 
 ## Running the API server
@@ -110,3 +113,7 @@ PYTHONPATH=src uvicorn main:app --reload --host 0.0.0.0 --port 8000
 - [Query Parameters and String Validations](https://fastapi.tiangolo.com/tutorial/query-params-str-validations/)
 - [Boto3 S3 Client upload_fileobj](https://docs.aws.amazon.com/boto3/latest/reference/services/s3/client/upload_fileobj.html)
 - [Boto3 DynamoDB Client scan](https://docs.aws.amazon.com/boto3/latest/reference/services/dynamodb/client/scan.html)
+- [DynamoDB Global Secondary Indexes (GSI)](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html)
+- [Intercepting URLs](https://docs.getmoto.org/en/latest/docs/contributing/development_tips/urls.html)
+- [Pytest Monkeypatch](https://docs.pytest.org/en/stable/_modules/_pytest/monkeypatch.html#monkeypatch)
+- [DynamoDB Partitions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.Partitions.html)
