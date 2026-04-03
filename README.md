@@ -105,6 +105,12 @@ curl "http://localhost:8000/users/email=testuser@email.com" | jq
 PYTHONPATH=src uvicorn main:app --reload --host 0.0.0.0 --port 8000
 ```
 
+## Docker Compose Up
+
+```sh
+docker compose up --build -d
+```
+
 ## References
 - [FastAPI Tutorial](https://fastapi.tiangolo.com/tutorial/)
 - [Boto3 Documentation](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html)
@@ -117,3 +123,5 @@ PYTHONPATH=src uvicorn main:app --reload --host 0.0.0.0 --port 8000
 - [Intercepting URLs](https://docs.getmoto.org/en/latest/docs/contributing/development_tips/urls.html)
 - [Pytest Monkeypatch](https://docs.pytest.org/en/stable/_modules/_pytest/monkeypatch.html#monkeypatch)
 - [DynamoDB Partitions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.Partitions.html)
+- [Python FastAPI package python-multipart installed but not found](https://stackoverflow.com/questions/76659992/python-fastapi-package-python-multipart-installed-but-not-found)
+- [FastAPI Multipart Intro](https://multipart.fastapiexpert.com/)

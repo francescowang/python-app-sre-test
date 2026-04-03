@@ -14,3 +14,8 @@
 - Test fixtures inject per-run table/bucket names
 - Ensured tests do not touch LocalStack or real AWS (moto-only mocks)
 - Minor code cleanup, stability fixes and doc updates
+1.1.0
+- Major refactor to use LocalStack
+- Added Dockerfile and docker-compose.yml to include LocalStack service
+- Updated .env-example with LocalStack authentication token
+- Minor code cleanup and doc updates

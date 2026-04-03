@@ -45,5 +45,5 @@ def test_post_user_missing_fields(client):
     r = client.post("/users", data={
         "name": "Incomplete User"
     }, files={"avatar": ("avatar.png", img_data, "image/png")})
-    assert r.status_code == 422  # Unprocessable Entity
+    assert r.status_code == 422
     assert "email" in r.text

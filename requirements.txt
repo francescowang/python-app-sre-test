@@ -4,3 +4,5 @@ boto3==1.42.82
 pydantic==2.12.5
 pytest==9.0.2
 moto==5.1.22
+python-dotenv==1.2.2
+python-multipart==0.0.22
